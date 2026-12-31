@@ -1,0 +1,6 @@
+{
+  "name": "안개숲 기록관",
+  "description": "1552년 조선과 일본 사이 동해의 영계 안개숲과 유호당, 영원꽃밭, 그리고 네 명의 신을 기록한 세계관 아카이브.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
